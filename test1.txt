@@ -3,6 +3,6 @@ using namespace std;
 
 int main(){
 
-    cout << "你好";
+    cout << "你好啊";
     return 0;
 }
